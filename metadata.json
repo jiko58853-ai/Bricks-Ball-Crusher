@@ -1,0 +1,6 @@
+{
+  "name": "Prism Breaker",
+  "description": "Neon arcade brick-breaking puzzle game with 100+ levels, 4 game modes, special power-up balls, and synthesized arcade audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
